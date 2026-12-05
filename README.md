@@ -94,6 +94,18 @@ Run:
 
 ---
 
+## 📄 Example Output
+
+Download the sample 3-page A4 PDF generated with fictitious keys (`Alice Example`): **[examples/ksp-alice-2026.pdf](examples/ksp-alice-2026.pdf)**
+
+### Page 1 — Full Verification Sheet
+![Example Page 1 — Full Verification Sheet](examples/example-page-1.png)
+
+### Pages 2 & 3 — Printable Cut-Out Slips (5 per A4 sheet)
+![Example Page 2 — Cut-Out Slips](examples/example-page-2.png)
+
+---
+
 ## 📖 CLI Options Reference
 
 | Flag | Default | Description |

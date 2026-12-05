@@ -1,5 +1,6 @@
 # Generated KSP PDFs and sample email lists
 *.pdf
+!examples/ksp-alice-2026.pdf
 emails.txt
 
 # Python bytecode / virtual environments
