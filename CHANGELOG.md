@@ -18,4 +18,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - CLI options: positional emails, `-f/--file`, `-o/--output`, `-k/--keyserver`, `--copies`, `--per-page`, `--owner`, `--title`, `--strict`, and `-V/--version`.
 - **Documentation & Project Governance**:
   - Added English `README.md` with usage examples, CLI reference, security notes, and PayPal/PIX support details (`pix_qr.png`).
-  - Added `LICENSE` (GNU GPLv3), `AUTHOR.md`, `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `DEVELOPMENT_PHILOSOPHY.md`, `SECURITY.md`, `TECH_STACK.md`, and `CHANGELOG.md`.
+  - Added `LICENSE` (GNU GPLv3), `AUTHORS.md`, `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `DEVELOPMENT_PHILOSOPHY.md`, `SECURITY.md`, `TECH_STACK.md`, and `CHANGELOG.md`.
