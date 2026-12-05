@@ -1,0 +1,10 @@
+# Generated KSP PDFs and sample email lists
+*.pdf
+emails.txt
+
+# Python bytecode / virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
