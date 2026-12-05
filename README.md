@@ -68,15 +68,15 @@ Create an `emails.txt` file (one address per line; empty lines and `#` comments 
 
 ```text
 # Personal & corporate identities
-gondim@gmail.com
-gondim@ispfocus.net.br
-marcelogondim@redesimtelecom.net.br
+alice@example.org
+alice@company.example
+alice@isp.example
 ```
 
 Run:
 
 ```bash
-./ksp_pdf.py -f emails.txt -o ksp-marcelo-gondim-2026.pdf
+./ksp_pdf.py -f emails.txt -o ksp-alice-2026.pdf
 ```
 
 ### 3. Customize Cut-Out Slips, Keyserver, and Headers
@@ -89,7 +89,7 @@ Run:
 ./ksp_pdf.py -f emails.txt --copies 0 --strict -o ksp-sheet-only.pdf
 
 # Override header title and owner name
-./ksp_pdf.py -f emails.txt --title "DebConf KSP 2026" --owner "Marcelo Gondim da Cunha"
+./ksp_pdf.py -f emails.txt --title "DebConf KSP 2026" --owner "Alice Example"
 ```
 
 ---
